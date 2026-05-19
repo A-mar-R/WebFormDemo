@@ -1,0 +1,30 @@
+﻿@model Employee
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+
+        <div class="col-md-4">
+           <form class="d-grid" asp-action="Details" asp-controller="Home" method="post">
+               <label asp-for="FirstName" class="fw-bold">Enter First Name:</label>
+               <input asp-for="FirstName" placeholder="First Name" class="form-control" />
+                <br />
+                <label asp-for="LastName" class="fw-bold" >Enter Last Name:</label>
+                <input asp-for="LastName" placeholder="Last Name" class="form-control" />
+                <br />
+                <label asp-for="Email" class="fw-bold">Enter Email:</label>
+                <input asp-for="Email" placeholder="Email" class="form-control" />
+                <br />
+                <label asp-for="Designation" class="fw-bold">Enter Designation:</label>
+                <input asp-for="Designation" placeholder="Designation" class="form-control" />
+                <br />
+                <label asp-for="Age" class="fw-bold">Enter Age:</label>
+                <input asp-for="Age" placeholder="Age" class="form-control" />
+                <br />
+                <label asp-for="Salary" class="fw-bold">Enter Salary:</label>
+                <input asp-for="Salary" placeholder="Salary" class="form-control" />
+                <br/>
+                <input type="submit" value="Submit" class="btn btn-primary" />
+            </form>
+       </div>
+    </div>
+</div>
